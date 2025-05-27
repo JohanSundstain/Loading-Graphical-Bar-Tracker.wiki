@@ -1,9 +1,10 @@
-# Добро пожаловать в документацию
+# 🚀 GitHub Actions CI/CD
 
-## 🛠 GitHub Actions
-- [Тестирование PR](test-on-pr)
-- [Автообновление версии](auto-bump-version)
-- [Публикация на PyPI](publish)
+Данная документация описывает три автоматизированных GitHub Actions, реализующих полноценный CI/CD процесс:
 
-## 📦 Структура проекта
+1. ✅ Проверка Pull Request (тестирование перед слиянием в `release`) link](test-on-pr)
+2. 🔁 Автоматическое обновление версии (инкремент patch/minor/major) link](auto-bump-version)
+3. 📦 Публикация Python-пакета на PyPI [link](publish)
+
+# 🛠 Структура проекта
 - [Проектная структура](project-structure)
